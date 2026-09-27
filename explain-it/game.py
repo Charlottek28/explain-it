@@ -35,7 +35,7 @@ CONCEPTS = [
     "what a constitution does", "the concept of privilege", "how memory works",
     "what a paradigm is", "why sleep matters", "what peer pressure is",
     "what a trade deficit is", "how the immune system works",
-    "what net neutrality is", "the concept of sunk cost", "what irony is",
+    "what net neutrality is", "what irony is",
     "how propaganda works", "what a social norm is", "how taxes work",
     "what burnout is", "the concept of risk", "what a hypothesis is",
     "how negotiation works", "what critical thinking is",
